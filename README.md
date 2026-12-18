@@ -27,7 +27,7 @@ _setup_jobs() lib/managers/menu/contractbrokergui.lua:1173
 
 ## Requirements
 
-- [SuperBLT](https://superblt.znix.xyz/)
+- [SuperBLT 64-bit](https://modworkshop.net/mod/58342)
 
 ## Installation
 
